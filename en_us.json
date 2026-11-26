@@ -1,0 +1,15 @@
+{
+  "category.visuals": "Visuals",
+  "key.visuals.toggle_hud": "Toggle player HP panel",
+  "key.visuals.toggle_effects": "Toggle particle effects",
+  "message.visuals.hud_on": "Player HP panel: ON",
+  "message.visuals.hud_off": "Player HP panel: OFF",
+  "message.visuals.fx_on": "Particle effects: ON",
+  "message.visuals.fx_off": "Particle effects: OFF",
+  "key.visuals.cycle_animation": "Change kill animation",
+  "message.visuals.anim_0": "Kill animation: RANDOM",
+  "message.visuals.anim_1": "Kill animation: SHARK",
+  "message.visuals.anim_2": "Kill animation: LIGHTNING",
+  "message.visuals.anim_3": "Kill animation: BLACK HOLE",
+  "message.visuals.anim_4": "Kill animation: FIREWORK"
+}

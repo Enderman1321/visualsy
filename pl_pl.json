@@ -1,0 +1,15 @@
+{
+  "category.visuals": "Visuals",
+  "key.visuals.toggle_hud": "Pokaz/ukryj panel HP graczy",
+  "key.visuals.toggle_effects": "Wlacz/wylacz efekty czasteczek",
+  "message.visuals.hud_on": "Panel HP graczy: WLACZONY",
+  "message.visuals.hud_off": "Panel HP graczy: WYLACZONY",
+  "message.visuals.fx_on": "Efekty czasteczek: WLACZONE",
+  "message.visuals.fx_off": "Efekty czasteczek: WYLACZONE",
+  "key.visuals.cycle_animation": "Zmien animacje zabojstwa",
+  "message.visuals.anim_0": "Animacja zabojstwa: LOSOWA",
+  "message.visuals.anim_1": "Animacja zabojstwa: REKIN",
+  "message.visuals.anim_2": "Animacja zabojstwa: PIORUN",
+  "message.visuals.anim_3": "Animacja zabojstwa: CZARNA DZIURA",
+  "message.visuals.anim_4": "Animacja zabojstwa: FAJERWERK"
+}
